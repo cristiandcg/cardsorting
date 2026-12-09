@@ -1,7 +1,13 @@
 {
   "studyId": "estudio-ia-2026",
   "title": "Evaluación de Arquitectura de Información — Plataforma Académica",
-  "instructions": "Ayúdanos a organizar las siguientes funcionalidades y contenidos según lo que consideres más lógico e intuitivo. Agrupa las tarjetas que creas que pertenecen juntas y asigna un nombre claro a cada grupo. No hay respuestas correctas o incorrectas.",
+  "aboutText": "Ayúdanos a organizar las siguientes funcionalidades y contenidos de forma intuitiva. No hay respuestas correctas o incorrectas; queremos entender cómo los agrupas naturalmente.",
+  "instructions": "Ayúdanos a organizar las siguientes funcionalidades y contenidos de forma intuitiva. No hay respuestas correctas o incorrectas; queremos entender cómo los agrupas naturalmente.",
+  "howToSteps": [
+    "Lee cada tarjeta del mazo izquierdo.",
+    "Arrástrala (o tócala en móvil) hacia la categoría donde creas que encaja mejor según su temática (o crea un grupo nuevo si el modo lo permite).",
+    "Puedes mover las tarjetas entre categorías cuantas veces quieras hasta sentirte cómodo con tu organización y pulsar Finalizar al terminar."
+  ],
   "consentText": "Acepto participar voluntariamente en este ejercicio de clasificación de tarjetas. Mis respuestas serán utilizadas únicamente con fines de investigación y mejora de experiencia de usuario.",
   "mode": "open",
   "askParticipantProfile": true,
