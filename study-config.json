@@ -14,27 +14,103 @@
   "profilePlaceholder": "Ej. Estudiante Pregrado, Diseñador UX, 24 años",
   "webhookUrl": "",
   "cards": [
-    { "id": "c1", "label": "Mi perfil académico", "description": "Datos personales, foto y programa inscrito" },
-    { "id": "c2", "label": "Cambiar contraseña", "description": "Seguridad y actualización de credenciales" },
-    { "id": "c3", "label": "Notificaciones y alertas", "description": "Preferencias de correo y avisos push" },
-    { "id": "c4", "label": "Catálogo de cursos", "description": "Explorar materias y electivas disponibles" },
-    { "id": "c5", "label": "Mis inscripciones activas", "description": "Cursos en progreso durante el semestre" },
-    { "id": "c6", "label": "Calendario de entregas", "description": "Fechas límite de tareas, quizzes y exámenes" },
-    { "id": "c7", "label": "Calificaciones y promedio", "description": "Notas parciales y acumulado histórico" },
-    { "id": "c8", "label": "Certificados descargables", "description": "Constancias de estudio y diplomas" },
-    { "id": "c9", "label": "Foros de discusión", "description": "Debates con docentes y compañeros" },
-    { "id": "c10", "label": "Mensajería directa", "description": "Chat interno con profesores o tutores" },
-    { "id": "c11", "label": "Biblioteca digital", "description": "Lecturas, papers y recursos multimedia" },
-    { "id": "c12", "label": "Grabaciones de clase", "description": "Videos de sesiones sincrónicas anteriores" },
-    { "id": "c13", "label": "Estado de pagos y matrícula", "description": "Recibos, becas y facturación" },
-    { "id": "c14", "label": "Soporte técnico", "description": "Reportar fallos de acceso o plataforma" },
-    { "id": "c15", "label": "Preguntas frecuentes (FAQ)", "description": "Guías rápidas de uso y trámites" },
-    { "id": "c16", "label": "Tutorías personalizadas", "description": "Agendar sesiones 1 a 1 con mentores" }
+    {
+      "id": "c1",
+      "label": "Mi perfil académico",
+      "description": "Datos personales, foto y programa inscrito"
+    },
+    {
+      "id": "c2",
+      "label": "Cambiar contraseña",
+      "description": "Seguridad y actualización de credenciales"
+    },
+    {
+      "id": "c3",
+      "label": "Notificaciones y alertas",
+      "description": "Preferencias de correo y avisos push"
+    },
+    {
+      "id": "c4",
+      "label": "Catálogo de cursos",
+      "description": "Explorar materias y electivas disponibles"
+    },
+    {
+      "id": "c5",
+      "label": "Mis inscripciones activas",
+      "description": "Cursos en progreso durante el semestre"
+    },
+    {
+      "id": "c6",
+      "label": "Calendario de entregas",
+      "description": "Fechas límite de tareas, quizzes y exámenes"
+    },
+    {
+      "id": "c7",
+      "label": "Calificaciones y promedio",
+      "description": "Notas parciales y acumulado histórico"
+    },
+    {
+      "id": "c8",
+      "label": "Certificados descargables",
+      "description": "Constancias de estudio y diplomas"
+    },
+    {
+      "id": "c9",
+      "label": "Foros de discusión",
+      "description": "Debates con docentes y compañeros"
+    },
+    {
+      "id": "c10",
+      "label": "Mensajería directa",
+      "description": "Chat interno con profesores o tutores"
+    },
+    {
+      "id": "c11",
+      "label": "Biblioteca digital",
+      "description": "Lecturas, papers y recursos multimedia"
+    },
+    {
+      "id": "c12",
+      "label": "Grabaciones de clase",
+      "description": "Videos de sesiones sincrónicas anteriores"
+    },
+    {
+      "id": "c13",
+      "label": "Estado de pagos y matrícula",
+      "description": "Recibos, becas y facturación"
+    },
+    {
+      "id": "c14",
+      "label": "Soporte técnico",
+      "description": "Reportar fallos de acceso o plataforma"
+    },
+    {
+      "id": "c15",
+      "label": "Preguntas frecuentes (FAQ)",
+      "description": "Guías rápidas de uso y trámites"
+    },
+    {
+      "id": "c16",
+      "label": "Tutorías personalizadas",
+      "description": "Agendar sesiones 1 a 1 con mentores"
+    }
   ],
   "predefinedCategories": [
-    { "id": "cat-1", "name": "Cuenta y Configuración" },
-    { "id": "cat-2", "name": "Aprendizaje y Cursos" },
-    { "id": "cat-3", "name": "Comunidad y Soporte" },
-    { "id": "cat-4", "name": "Trámites y Pagos" }
+    {
+      "id": "cat-1",
+      "name": "Cuenta y Configuración"
+    },
+    {
+      "id": "cat-2",
+      "name": "Aprendizaje y Cursos"
+    },
+    {
+      "id": "cat-3",
+      "name": "Comunidad y Soporte"
+    },
+    {
+      "id": "cat-4",
+      "name": "Trámites y Pagos"
+    }
   ]
 }
