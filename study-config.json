@@ -1,116 +1,140 @@
 {
-  "studyId": "estudio-ia-2026",
-  "title": "Evaluación de Arquitectura de Información — Plataforma Académica",
-  "aboutText": "Ayúdanos a organizar las siguientes funcionalidades y contenidos de forma intuitiva. No hay respuestas correctas o incorrectas; queremos entender cómo los agrupas naturalmente.",
-  "instructions": "Ayúdanos a organizar las siguientes funcionalidades y contenidos de forma intuitiva. No hay respuestas correctas o incorrectas; queremos entender cómo los agrupas naturalmente.",
+  "studyId": "estudio-rae-2026",
+  "title": "Evaluación de Arquitectura de Información — Ecosistema Digital RAE",
+  "aboutText": "Ayúdanos a organizar estas secciones y herramientas del portal de la Real Academia Española (RAE) según cómo te resulte más lógico encontrarlas. No hay respuestas correctas o incorrectas.",
+  "instructions": "Ayúdanos a organizar estas secciones y herramientas del portal de la Real Academia Española (RAE) según cómo te resulte más lógico encontrarlas. No hay respuestas correctas o incorrectas.",
   "howToSteps": [
-    "Lee cada tarjeta del mazo izquierdo.",
-    "Arrástrala (o tócala en móvil) hacia la categoría donde creas que encaja mejor según su temática (o crea un grupo nuevo si el modo lo permite).",
-    "Puedes mover las tarjetas entre categorías cuantas veces quieras hasta sentirte cómodo con tu organización y pulsar Finalizar al terminar."
+    "Lee cada tarjeta del mazo y su descripción breve.",
+    "Arrástrala (o tócala en móvil) hacia la categoría donde creas que encaja mejor.",
+    "Puedes reubicar tarjetas, ajustar el orden y pulsar Finalizar cuando termines."
   ],
   "consentText": "Acepto participar voluntariamente en este ejercicio de clasificación de tarjetas. Mis respuestas serán utilizadas únicamente con fines de investigación y mejora de experiencia de usuario.",
-  "mode": "closed",
+  "mode": "hybrid",
   "askParticipantProfile": true,
-  "profilePlaceholder": "Ej. Estudiante Pregrado, Diseñador UX, 24 años",
+  "profilePlaceholder": "Ej. Estudiante, Docente, Investigador, Profesional",
   "webhookUrl": "",
   "cards": [
     {
-      "id": "c1",
-      "label": "Mi perfil académico",
-      "description": "Datos personales, foto y programa inscrito"
+      "id": "rae-02",
+      "label": "Buscador global de diccionarios",
+      "description": "Consultar el significado, ortografía o conjugación de una palabra de forma inmediata"
     },
     {
-      "id": "c2",
-      "label": "Cambiar contraseña",
-      "description": "Seguridad y actualización de credenciales"
+      "id": "rae-03",
+      "label": "Diccionario de la lengua española (DLE)",
+      "description": "Verificar definiciones oficiales, etimología, sinónimos y conjugación verbal"
     },
     {
-      "id": "c3",
-      "label": "Notificaciones y alertas",
-      "description": "Preferencias de correo y avisos push"
+      "id": "rae-04",
+      "label": "Diccionario panhispánico de dudas (DPD)",
+      "description": "Resolver dudas concretas sobre régimen preposicional, acentuación, extranjerismos o concordancia"
     },
     {
-      "id": "c4",
-      "label": "Catálogo de cursos",
-      "description": "Explorar materias y electivas disponibles"
+      "id": "rae-05",
+      "label": "Diccionario panhispánico del español jurídico (DPEJ)",
+      "description": "Consultar terminología jurídica del ámbito hispanohablante"
     },
     {
-      "id": "c5",
-      "label": "Mis inscripciones activas",
-      "description": "Cursos en progreso durante el semestre"
+      "id": "rae-06",
+      "label": "Diccionario histórico de la lengua española (DHLE)",
+      "description": "Investigar la evolución histórica y cronológica del léxico español"
     },
     {
-      "id": "c6",
-      "label": "Calendario de entregas",
-      "description": "Fechas límite de tareas, quizzes y exámenes"
+      "id": "rae-08",
+      "label": "Nueva gramática de la lengua española",
+      "description": "Consultar reglas sintácticas y morfológicas del español"
     },
     {
-      "id": "c7",
-      "label": "Calificaciones y promedio",
-      "description": "Notas parciales y acumulado histórico"
+      "id": "rae-09",
+      "label": "Ortografía de la lengua española",
+      "description": "Verificar normas oficiales de acentuación, puntuación y uso de grafías"
     },
     {
-      "id": "c8",
-      "label": "Certificados descargables",
-      "description": "Constancias de estudio y diplomas"
+      "id": "rae-10",
+      "label": "Español al día / Dudas rápidas",
+      "description": "Encontrar respuestas claras y divulgativas a dudas frecuentes del idioma"
     },
     {
-      "id": "c9",
-      "label": "Foros de discusión",
-      "description": "Debates con docentes y compañeros"
+      "id": "rae-11",
+      "label": "Formulario de consultas lingüísticas",
+      "description": "Enviar una pregunta lingüística personalizada al departamento de «Español al día»"
     },
     {
-      "id": "c10",
-      "label": "Mensajería directa",
-      "description": "Chat interno con profesores o tutores"
+      "id": "rae-12",
+      "label": "Observatorio de palabras",
+      "description": "Consultar neologismos, extranjerismos y voces recientes aún no incluidas en el DLE"
     },
     {
-      "id": "c11",
-      "label": "Biblioteca digital",
-      "description": "Lecturas, papers y recursos multimedia"
+      "id": "rae-17",
+      "label": "Enclave RAE",
+      "description": "Acceder a servicios lingüísticos avanzados, verificadores y recursos profesionales"
     },
     {
-      "id": "c12",
-      "label": "Grabaciones de clase",
-      "description": "Videos de sesiones sincrónicas anteriores"
+      "id": "rae-13",
+      "label": "Corpus del Español del Siglo XXI (CORPES XXI)",
+      "description": "Analizar frecuencias, concordancias y usos reales del español contemporáneo"
     },
     {
-      "id": "c13",
-      "label": "Estado de pagos y matrícula",
-      "description": "Recibos, becas y facturación"
+      "id": "rae-14",
+      "label": "Corpus de Referencia del Español Actual (CREA)",
+      "description": "Consultar textos escritos y orales del español entre 1975 y 2004"
     },
     {
-      "id": "c14",
-      "label": "Soporte técnico",
-      "description": "Reportar fallos de acceso o plataforma"
+      "id": "rae-15",
+      "label": "Corpus Diacrónico del Español (CORDE)",
+      "description": "Investigar textos históricos del español desde los orígenes hasta 1974"
     },
     {
-      "id": "c15",
-      "label": "Preguntas frecuentes (FAQ)",
-      "description": "Guías rápidas de uso y trámites"
+      "id": "rae-16",
+      "label": "Nuevo Tesoro Lexicográfico (NTLLE)",
+      "description": "Consultar ediciones históricas de diccionarios desde 1495 hasta 1992"
     },
     {
-      "id": "c16",
-      "label": "Tutorías personalizadas",
-      "description": "Agendar sesiones 1 a 1 con mentores"
+      "id": "rae-23",
+      "label": "Archivo y Biblioteca Digital",
+      "description": "Consultar manuscritos, incunables y fondos patrimoniales digitalizados"
+    },
+    {
+      "id": "rae-21",
+      "label": "Actualidad y Noticias",
+      "description": "Informarse sobre nuevos lanzamientos, congresos, fallecimientos y actos académicos"
+    },
+    {
+      "id": "rae-22",
+      "label": "Publicaciones y Boletines (BRAE / BANLE)",
+      "description": "Descargar o consultar artículos científicos y boletines filológicos"
+    },
+    {
+      "id": "rae-24",
+      "label": "Escuela de Lexicografía Hispánica (ELH)",
+      "description": "Conocer programas de máster, becas y formación especializada en lexicografía"
+    },
+    {
+      "id": "rae-26",
+      "label": "Contacto, Sede y Atención al ciudadano",
+      "description": "Ubicar la sede física, horarios de visita, prensa o canales administrativos"
     }
   ],
   "predefinedCategories": [
     {
       "id": "cat-1",
-      "name": "Cuenta y Configuración"
+      "name": "Diccionarios y consulta de palabras"
     },
     {
       "id": "cat-2",
-      "name": "Aprendizaje y Cursos"
+      "name": "Normativa, dudas y uso del idioma"
     },
     {
       "id": "cat-3",
-      "name": "Comunidad y Soporte"
+      "name": "Corpus, archivos e investigación"
     },
     {
       "id": "cat-4",
-      "name": "Trámites y Pagos"
+      "name": "Novedades, publicaciones y formación"
+    },
+    {
+      "id": "cat-5",
+      "name": "La institución, academias y contacto"
     }
   ]
 }
