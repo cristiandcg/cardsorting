@@ -9,7 +9,7 @@
     "Puedes mover las tarjetas entre categorías cuantas veces quieras hasta sentirte cómodo con tu organización y pulsar Finalizar al terminar."
   ],
   "consentText": "Acepto participar voluntariamente en este ejercicio de clasificación de tarjetas. Mis respuestas serán utilizadas únicamente con fines de investigación y mejora de experiencia de usuario.",
-  "mode": "open",
+  "mode": "closed",
   "askParticipantProfile": true,
   "profilePlaceholder": "Ej. Estudiante Pregrado, Diseñador UX, 24 años",
   "webhookUrl": "",
